@@ -1,0 +1,39 @@
+{
+  "imports": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [{ "type": "ImportDefaultSpecifier", "local": { "type": "Identifier", "name": "fsRoutes" } }],
+      "source": { "type": "Literal", "value": "./endpoints/fs/routes.js", "raw": "\"./endpoints/fs/routes.js\"" }
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [{ "type": "ImportSpecifier", "imported": { "type": "Identifier", "name": "serve" }, "local": { "type": "Identifier", "name": "serve" } }],
+      "source": { "type": "Literal", "value": "@hono/node-server", "raw": "\"@hono/node-server\"" }
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [{ "type": "ImportSpecifier", "imported": { "type": "Identifier", "name": "pathToFileURL" }, "local": { "type": "Identifier", "name": "pathToFileURL" } }],
+      "source": { "type": "Literal", "value": "node:url", "raw": "\"node:url\"" }
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [{ "type": "ImportDefaultSpecifier", "local": { "type": "Identifier", "name": "path" } }],
+      "source": { "type": "Literal", "value": "node:path", "raw": "\"node:path\"" }
+    }
+  ],
+  "mount": {
+    "type": "ExpressionStatement",
+    "expression": {
+      "type": "CallExpression",
+      "callee": {
+        "type": "MemberExpression",
+        "object": { "type": "Identifier", "name": "app" },
+        "property": { "type": "Identifier", "name": "route" }
+      },
+      "arguments": [
+        { "type": "Literal", "value": "/fs", "raw": "\"/fs\"" },
+        { "type": "Identifier", "name": "fsRoutes" }
+      ]
+    }
+  }
+}

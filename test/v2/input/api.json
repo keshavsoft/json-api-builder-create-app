@@ -1,0 +1,9 @@
+{
+  "root": "api",
+  "port": 3000,
+  "strategies": {
+    "fs": {
+      "file-sync": true
+    }
+  }
+}
