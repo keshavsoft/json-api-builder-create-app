@@ -1,0 +1,105 @@
+[
+  {
+    "type": "ExportNamedDeclaration",
+    "declaration": {
+      "type": "FunctionDeclaration",
+      "id": { "type": "Identifier", "name": "startServer" },
+      "params": [
+        {
+          "type": "AssignmentPattern",
+          "left": { "type": "Identifier", "name": "port" },
+          "right": {
+            "type": "CallExpression",
+            "callee": { "type": "Identifier", "name": "Number" },
+            "arguments": [
+              {
+                "type": "LogicalExpression",
+                "left": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "MemberExpression",
+                    "object": { "type": "Identifier", "name": "process" },
+                    "property": { "type": "Identifier", "name": "env" }
+                  },
+                  "property": { "type": "Identifier", "name": "PORT" }
+                },
+                "operator": "??",
+                "right": { "type": "Literal", "value": 3000, "raw": "3000" }
+              }
+            ]
+          }
+        }
+      ],
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ReturnStatement",
+            "argument": {
+              "type": "CallExpression",
+              "callee": { "type": "Identifier", "name": "serve" },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "key": { "type": "Identifier", "name": "fetch" },
+                      "value": {
+                        "type": "MemberExpression",
+                        "object": { "type": "Identifier", "name": "app" },
+                        "property": { "type": "Identifier", "name": "fetch" }
+                      },
+                      "kind": "init"
+                    },
+                    {
+                      "type": "Property",
+                      "key": { "type": "Identifier", "name": "port" },
+                      "value": { "type": "Identifier", "name": "port" },
+                      "kind": "init"
+                    },
+                    {
+                      "type": "Property",
+                      "key": { "type": "Identifier", "name": "hostname" },
+                      "value": { "type": "Literal", "value": "0.0.0.0", "raw": "\"0.0.0.0\"" },
+                      "kind": "init"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "ExpressionStatement",
+    "expression": {
+      "type": "CallExpression",
+      "callee": { "type": "Identifier", "name": "startServer" },
+      "arguments": [
+        {
+          "type": "CallExpression",
+          "callee": { "type": "Identifier", "name": "Number" },
+          "arguments": [
+            {
+              "type": "LogicalExpression",
+              "left": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": { "type": "Identifier", "name": "process" },
+                  "property": { "type": "Identifier", "name": "env" }
+                },
+                "property": { "type": "Identifier", "name": "PORT" }
+              },
+              "operator": "??",
+              "right": { "type": "Literal", "value": 3000, "raw": "3000" }
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
