@@ -1,0 +1,27 @@
+{
+  "import": {
+    "type": "ImportDeclaration",
+    "specifiers": [
+      {
+        "type": "ImportDefaultSpecifier",
+        "local": { "type": "Identifier", "name": "apiRoutes" }
+      }
+    ],
+    "source": { "type": "Literal", "value": "./api/routes.js", "raw": "\"./api/routes.js\"" }
+  },
+  "mount": {
+    "type": "ExpressionStatement",
+    "expression": {
+      "type": "CallExpression",
+      "callee": {
+        "type": "MemberExpression",
+        "object": { "type": "Identifier", "name": "app" },
+        "property": { "type": "Identifier", "name": "route" }
+      },
+      "arguments": [
+        { "type": "Literal", "value": "/api", "raw": "\"/api\"" },
+        { "type": "Identifier", "name": "apiRoutes" }
+      ]
+    }
+  }
+}
