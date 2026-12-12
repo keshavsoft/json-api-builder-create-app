@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-create-app",
-  "version": "1.4.3",
+  "version": "1.5.1",
   "description": "Create app and hook app strategies stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
@@ -43,6 +43,7 @@
     "json-api-builder-alter-content": "^1.6.1",
     "json-api-builder-create-files": "^1.2.1",
     "json-api-builder-create-folders": "^1.2.1",
+    "json-api-builder-input": "file:../json-api-builder-input",
     "json-api-builder-insert-content": "^1.2.1"
   }
 }
