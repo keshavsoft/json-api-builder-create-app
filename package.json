@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-create-app",
-  "version": "1.6.1",
+  "version": "1.7.1",
   "description": "Create app and hook app strategies stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
@@ -40,10 +40,10 @@
   },
   "homepage": "https://keshavsoft.github.io/json-api-builder-create-app/",
   "devDependencies": {
-    "json-api-builder-alter-content": "file:../json-api-builder-alter-content",
+    "json-api-builder-alter-content": "^1.8.1",
     "json-api-builder-create-files": "^1.2.1",
     "json-api-builder-create-folders": "^1.2.1",
-    "json-api-builder-input": "file:../json-api-builder-input",
+    "json-api-builder-input": "^1.7.2",
     "json-api-builder-insert-content": "^1.4.2"
   }
 }

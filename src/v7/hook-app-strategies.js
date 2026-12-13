@@ -20,12 +20,12 @@ function createApiRouteNodes(api) {
     const importPath = `./${rootName}/routes.js`;
     const routePath = `/${rootName}`;
 
-    const importNode = deepClone(builderInput.snippets.routeImportJson);
+    const importNode = deepClone(builderInput.snippets.routes?.importJson);
     importNode.specifiers[0].local.name = localName;
     importNode.source.value = importPath;
     importNode.source.raw = JSON.stringify(importPath);
 
-    const mountNode = deepClone(builderInput.snippets.routeMountJson);
+    const mountNode = deepClone(builderInput.snippets.routes?.mountJson);
     const routeLiteral = mountNode.expression.arguments[0];
     routeLiteral.value = routePath;
     routeLiteral.raw = JSON.stringify(routePath);
