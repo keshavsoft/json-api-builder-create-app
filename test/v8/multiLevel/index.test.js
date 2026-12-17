@@ -19,7 +19,7 @@ const appjsJsons = builderInput?.snippets?.appjs;
 
 const appJson = builderInput?.templates?.appJson;
 
-const outputRoot = path.resolve("test/v8/output");
+const outputRoot = path.resolve("test/v8/multiLevel/output");
 
 test("V8 orchestrator builds complete application purely via AST and astring", () => {
     fs.rmSync(outputRoot, { recursive: true, force: true });
