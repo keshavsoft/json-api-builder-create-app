@@ -1,11 +1,11 @@
 import { createApp } from "./createApp/index.js";
-import { hookAppStrategies } from "./hook-app-strategies.js";
+import alterAst from "./alterAst/index.js";
 import { emitApp } from "./emit-app.js";
 
 export function buildApp({ apiJson, outputRoot, appJson }) {
     const baseJson = createApp({ outputRoot, appJson });
 
-    const alteredJson = hookAppStrategies({ ast: baseJson, apiJson });
+    const alteredJson = alterAst({ ast: baseJson, apiJson });
 
     return emitApp({ ast: alteredJson, outputRoot });
 }
