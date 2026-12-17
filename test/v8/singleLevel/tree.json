@@ -1,7 +1,5 @@
 {
-  "api": {
-    "receipts": {
-      "end-points.js": "endPointsJson"
-    }
+  "receipts": {
+    "end-points.js": "endPointsJson"
   }
 }
