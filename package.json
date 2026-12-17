@@ -40,10 +40,10 @@
   },
   "homepage": "https://keshavsoft.github.io/json-api-builder-create-app/",
   "devDependencies": {
-    "json-api-builder-alter-content": "^1.8.1",
-    "json-api-builder-create-files": "^1.2.1",
-    "json-api-builder-create-folders": "^1.2.1",
+    "json-api-builder-create-files": "^1.3.1",
+    "json-api-builder-create-folders": "^1.3.2",
     "json-api-builder-input": "^1.7.2",
-    "json-api-builder-insert-content": "^1.4.2"
+    "json-api-builder-insert-content": "^1.4.3",
+    "json-api-builder-alter-content": "^1.9.1"
   }
 }
