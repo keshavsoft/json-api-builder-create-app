@@ -22,19 +22,23 @@ const startFunc = ({ entries, ast, mountSnippetTemplate }) => {
         mountNode.expression.arguments[0].value = routePath;
         mountNode.expression.arguments[0].raw = JSON.stringify(routePath);
 
-        mountNode.expression.arguments[1] = {
-            type: "CallExpression",
-            callee: {
-                type: "Identifier",
-                name: localName
-            },
-            arguments: [
-                {
+        if (mountNode.expression.arguments[1]?.callee) {
+            mountNode.expression.arguments[1].callee.name = localName;
+        } else {
+            mountNode.expression.arguments[1] = {
+                type: "CallExpression",
+                callee: {
                     type: "Identifier",
-                    name: "input"
-                }
-            ]
-        };
+                    name: localName
+                },
+                arguments: [
+                    {
+                        type: "Identifier",
+                        name: "input"
+                    }
+                ]
+            };
+        }
 
         return mountNode;
     });
