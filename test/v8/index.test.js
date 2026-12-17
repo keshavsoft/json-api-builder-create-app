@@ -25,7 +25,7 @@ test("V2 orchestrator builds complete application purely via AST and astring", (
     alterontent({ tree, outputRoot, routesJsons });
 
     const result = buildApp({
-        apiJson: builderInput?.content?.openapiJson,
+        apiJson: builderInput?.templates?.appJson,
         outputRoot, appJson
     });
 
